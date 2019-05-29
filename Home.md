@@ -1,0 +1,17 @@
+# 2D Raycasting Wiki
+## Coding Challenge 145: 2D Raycasting
+This wiki contains information regarding our 2D Raycasting Coding Challenge summative.
+
+Raycasting is a rendering technique typically used to create 3D perspectives in a 2D map. The technique was typically used back when computers did not have the processing power to render in real time 3D engines. Because only one calculation is required per vertical line, raycasting is able to be run quickly on slower computers. The most notable examples of raycasting being used are id Software’s first-person shooters Wolfenstein 3D (1992), and Doom (1993).
+
+![2D Raycasting used in Doom](https://motherboard-images.vice.com/content-images/contentimage/no-id/1463335845341958.png)
+
+## Preview
+![Preview of Coding Challenge](https://media.giphy.com/media/RN8R0AxcZ7Snx1i93R/giphy.gif)
+
+## Links
+[2D Raycasting Examples](https://lodev.org/cgtutor/raycasting.html)  
+[Coding Challenge Video](https://www.youtube.com/watch?v=TOEi6T2mtHo)
+
+Matteo Capitani, Michael Lam, Vinay Meldrum  
+ICS4U
