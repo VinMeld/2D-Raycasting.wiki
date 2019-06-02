@@ -10,7 +10,7 @@ Raycasting is a rendering technique typically used to create 3D perspectives in 
 ![Preview of Coding Challenge](https://media.giphy.com/media/RN8R0AxcZ7Snx1i93R/giphy.gif)
 
 ## Links
-[2D Raycasting Examples](https://lodev.org/cgtutor/raycasting.html)  
+[Research: 2D Raycasting](https://lodev.org/cgtutor/raycasting.html)  
 [Coding Challenge Video](https://www.youtube.com/watch?v=TOEi6T2mtHo)
 
 Matteo Capitani, Michael Lam, Vinay Meldrum  
