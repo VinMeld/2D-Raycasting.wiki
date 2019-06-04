@@ -6,6 +6,8 @@ Raycasting is a rendering technique typically used to create 3D perspectives in 
 
 ![2D Raycasting used in Doom](https://motherboard-images.vice.com/content-images/contentimage/no-id/1463335845341958.png)
 
+To recreate this Coding Challenge, we used GitHub Projects to map out each task to be completed. We also used the Issues tab to mark down bugs in our project. To develop the program, we used Atom to collaboratively code, Processing and the p5.js library, referencing Daniel Shiffman’s original code; and GitHub to update our changes.
+
 ## Preview
 ![Preview of Coding Challenge](https://media.giphy.com/media/RN8R0AxcZ7Snx1i93R/giphy.gif)
 
