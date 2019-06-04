@@ -1,0 +1,3 @@
+Raytracing, not to be confused with raycasting, is a rendering technique used to generate images by tracing the path of light and simulating the effects of its interaction with virtual objects, such as reflection and refraction. Because it produces a very realistic image, its computational costs are high and therefore are not widely used. Recent developments have however allowed the use of the technology in consumer-grade products, such as with the nVidia GeForce RTX 2080 graphics card.
+
+![Comparison of an image with and without raytracing](https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2018/10/geforce-rtx-bfv-rt-slider-v3-1024x576.png)
