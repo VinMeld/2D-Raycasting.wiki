@@ -15,5 +15,5 @@ To recreate this Coding Challenge, we used GitHub Projects to map out each task 
 [Research: 2D Raycasting](https://lodev.org/cgtutor/raycasting.html)  
 [Coding Challenge Video](https://www.youtube.com/watch?v=TOEi6T2mtHo)
 
-Matteo Capitani, Michael Lam, Vinay Meldrum  
+Matteo Capitani, Michael Lam, Vinay M  
 ICS4U
